@@ -1,0 +1,26 @@
+.article-page {
+  width: 90%;
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: white;
+}
+
+.article-image {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.article-content {
+  padding: 2rem;
+
+  h1 {
+    margin-bottom: 1rem;
+  }
+}
+
+.article-meta {
+  display: flex;
+  gap: 1rem;
+  color: gray;
+  margin-bottom: 2rem;
+}
